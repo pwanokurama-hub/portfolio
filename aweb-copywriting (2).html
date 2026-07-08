@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AWEB COPYWRITING — Words that close.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,900;1,9..144,600;1,9..144,900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#05060B;
+    --paper:#EAEFFA;
+    --highlighter:#3E6BFF;
+    --signal:#7FA0FF;
+    --grey:#6E7A94;
+    --paper-dim:#B7C1DA;
+    --line: rgba(234,239,250,0.12);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(62,107,255,0.22), transparent),
+      radial-gradient(ellipse 60% 40% at 90% 30%, rgba(62,107,255,0.10), transparent),
+      var(--ink);
+    color:var(--paper);
+    font-family:'IBM Plex Sans', sans-serif;
+    line-height:1.5;
+    overflow-x:hidden;
+  }
+  ::selection{ background:var(--highlighter); color:var(--paper); }
+
+  a{ color:inherit; }
+
+  .wrap{ max-width:1180px; margin:0 auto; padding:0 32px; }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(20,18,15,0.88);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(242,238,227,0.12);
+  }
+  nav.wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    height:76px;
+  }
+  .logo{
+    font-family:'Fraunces', serif; font-weight:900; font-size:1.15rem;
+    letter-spacing:0.02em;
+  }
+  .logo span{ color:var(--highlighter); }
+  .navlinks{ display:flex; gap:32px; font-family:'IBM Plex Mono', monospace; font-size:0.78rem; letter-spacing:0.06em; text-transform:uppercase;}
+  .navlinks a{ text-decoration:none; opacity:0.75; transition:opacity .2s;}
+  .navlinks a:hover{ opacity:1; }
+  .navcall{
+    font-family:'IBM Plex Mono', monospace; font-size:0.85rem;
+    border:1px solid var(--paper); padding:9px 16px; text-decoration:none;
+    transition: background .2s, color .2s;
+  }
+  .navcall:hover{ background:var(--highlighter); color:var(--ink); border-color:var(--highlighter);}
+  @media (max-width:760px){ .navlinks{ display:none; } }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding:110px 0 90px;
+    position:relative;
+    border-bottom:1px solid rgba(242,238,227,0.12);
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace; font-size:0.78rem;
+    letter-spacing:0.14em; text-transform:uppercase; color:var(--highlighter);
+    display:flex; align-items:center; gap:10px; margin-bottom:26px;
+  }
+  .eyebrow::before{ content:''; width:26px; height:1px; background:var(--highlighter); }
+  h1.headline{
+    font-family:'Fraunces', serif;
+    font-weight:900;
+    font-size:clamp(2.6rem, 7vw, 5.6rem);
+    line-height:0.98;
+    letter-spacing:-0.01em;
+    max-width:15ch;
+  }
+  h1.headline .mark{
+    position:relative; font-style:italic; font-weight:600; white-space:nowrap;
+  }
+  h1.headline .mark::after{
+    content:''; position:absolute; left:-4px; right:-4px; bottom:0.06em; height:0.36em;
+    background:var(--highlighter); z-index:-1; transform:skew(-3deg);
+  }
+  .hero-sub{
+    margin-top:30px; max-width:46ch; font-size:1.15rem; color:var(--paper-dim); font-weight:400;
+  }
+  .hero-cta{
+    margin-top:44px; display:flex; align-items:center; gap:22px; flex-wrap:wrap;
+  }
+  .btn-primary{
+    font-family:'IBM Plex Mono', monospace; font-size:0.9rem; text-transform:uppercase; letter-spacing:0.06em;
+    background:var(--signal); color:var(--paper); text-decoration:none;
+    padding:16px 28px; display:inline-flex; align-items:center; gap:10px;
+    transition:transform .18s ease, background .18s ease;
+  }
+  .btn-primary:hover{ background:#ff4a3a; transform:translate(-2px,-2px); }
+  .btn-ghost{
+    font-family:'IBM Plex Mono', monospace; font-size:0.85rem; text-decoration:underline;
+    text-underline-offset:5px; color:var(--paper-dim);
+  }
+  .hero-meta{
+    margin-top:70px; display:flex; gap:44px; flex-wrap:wrap;
+    font-family:'IBM Plex Mono', monospace; font-size:0.78rem; color:var(--grey);
+    border-top:1px solid rgba(242,238,227,0.12); padding-top:22px;
+  }
+  .hero-meta b{ color:var(--paper); display:block; font-size:1.4rem; font-family:'Fraunces', serif; font-weight:600; margin-bottom:4px;}
+
+  /* ---------- SECTION SHELL ---------- */
+  section{ padding:100px 0; border-bottom:1px solid rgba(242,238,227,0.12); }
+  .section-head{ display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:56px; flex-wrap:wrap;}
+  .section-title{ font-family:'Fraunces', serif; font-weight:900; font-size:clamp(1.9rem,4vw,3rem); letter-spacing:-0.01em;}
+  .section-note{ font-family:'IBM Plex Mono', monospace; font-size:0.8rem; color:var(--grey); max-width:34ch; }
+
+  /* ---------- SWIPE FILE (signature) ---------- */
+  .swipe-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:28px; max-width:920px; }
+  @media (max-width:760px){ .swipe-grid{ grid-template-columns:1fr; } }
+  .swipe-card{
+    background:linear-gradient(180deg, rgba(62,107,255,0.08), rgba(255,255,255,0.02));
+    border:1px solid rgba(234,239,250,0.14);
+    color:var(--paper); padding:30px 26px 26px;
+    position:relative; min-height:360px; display:flex; flex-direction:column;
+    box-shadow:0 0 0 rgba(62,107,255,0);
+    transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .swipe-card:hover{ transform:translate(-3px,-3px); box-shadow:0 18px 40px rgba(62,107,255,0.18); border-color:rgba(62,107,255,0.5); }
+  .swipe-tag{
+    font-family:'IBM Plex Mono', monospace; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.08em;
+    color:var(--signal); margin-bottom:14px;
+  }
+  .swipe-headline{
+    font-family:'Fraunces', serif; font-weight:900; font-size:1.5rem; line-height:1.15; margin-bottom:16px;
+  }
+  .swipe-body{ font-size:0.95rem; color:var(--paper-dim); flex:1; }
+  .swipe-body mark{
+    background:rgba(62,107,255,0.3); color:var(--paper); padding:0 3px;
+  }
+  .swipe-margin{
+    margin-top:18px; padding-top:14px; border-top:1px dashed rgba(234,239,250,0.2);
+    font-family:'Fraunces', serif; font-style:italic; font-weight:600; font-size:0.85rem;
+    color:var(--signal); display:flex; gap:8px; align-items:flex-start;
+  }
+  .swipe-margin::before{ content:'✎'; font-style:normal; }
+  .swipe-foot{
+    margin-top:20px; font-family:'IBM Plex Mono', monospace; font-size:0.72rem; color:var(--grey);
+    display:flex; justify-content:space-between; border-top:1px solid rgba(234,239,250,0.12); padding-top:12px;
+  }
+
+  /* ---------- SERVICES ---------- */
+  .services-list{ border-top:1px solid rgba(242,238,227,0.12); }
+  .service-row{
+    display:grid; grid-template-columns:60px 1fr 1fr; gap:24px; align-items:baseline;
+    padding:30px 0; border-bottom:1px solid rgba(242,238,227,0.12);
+  }
+  @media (max-width:760px){ .service-row{ grid-template-columns:1fr; gap:8px; } }
+  .service-num{ font-family:'IBM Plex Mono', monospace; color:var(--highlighter); font-size:0.85rem; }
+  .service-name{ font-family:'Fraunces', serif; font-weight:600; font-size:1.5rem; }
+  .service-desc{ color:var(--grey); font-size:0.95rem; max-width:46ch; }
+
+  /* ---------- PROCESS ---------- */
+  .process-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:2px; background:rgba(242,238,227,0.12); }
+  @media (max-width:900px){ .process-grid{ grid-template-columns:1fr 1fr; } }
+  .process-step{ background:var(--ink); padding:34px 26px; }
+  .process-step .k{ font-family:'IBM Plex Mono', monospace; color:var(--signal); font-size:0.78rem; margin-bottom:14px; }
+  .process-step h3{ font-family:'Fraunces', serif; font-weight:600; font-size:1.25rem; margin-bottom:10px; }
+  .process-step p{ color:var(--grey); font-size:0.88rem; }
+
+  /* ---------- PROOF ---------- */
+  .proof-note{
+    font-family:'IBM Plex Mono', monospace; font-size:0.75rem; color:var(--grey);
+    margin-bottom:40px; border-left:2px solid var(--highlighter); padding-left:14px; max-width:60ch;
+  }
+  .proof-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+  @media (max-width:900px){ .proof-grid{ grid-template-columns:1fr; } }
+  .proof-card{ border:1px solid rgba(242,238,227,0.18); padding:28px; }
+  .proof-quote{ font-family:'Fraunces', serif; font-style:italic; font-size:1.1rem; line-height:1.4; margin-bottom:18px; }
+  .proof-who{ font-family:'IBM Plex Mono', monospace; font-size:0.75rem; color:var(--grey); }
+
+  /* ---------- CONTACT ---------- */
+  .contact{ text-align:left; }
+  .contact-headline{
+    font-family:'Fraunces', serif; font-weight:900; font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.02; max-width:18ch; margin-bottom:34px;
+  }
+  .contact-headline em{ color:var(--highlighter); font-style:italic; }
+  .contact-grid{ display:flex; gap:60px; flex-wrap:wrap; align-items:flex-start; justify-content:space-between; }
+  .contact-block{ font-family:'IBM Plex Mono', monospace; font-size:0.85rem; }
+  .contact-block .label{ color:var(--grey); font-size:0.72rem; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:8px; }
+  .contact-block .value{ font-size:1.6rem; font-family:'Fraunces', serif; font-weight:600; color:var(--paper); }
+  .contact-block .value.highlighter{ color:var(--highlighter); }
+  form.leadform{ flex:1; min-width:280px; max-width:460px; display:flex; flex-direction:column; gap:14px; }
+  form.leadform input, form.leadform textarea{
+    background:transparent; border:none; border-bottom:1px solid rgba(242,238,227,0.3);
+    color:var(--paper); font-family:'IBM Plex Sans', sans-serif; font-size:1rem; padding:12px 4px;
+    outline:none; transition:border-color .2s;
+  }
+  form.leadform input:focus, form.leadform textarea:focus{ border-color:var(--highlighter); }
+  form.leadform textarea{ resize:vertical; min-height:80px; }
+  form.leadform ::placeholder{ color:var(--grey); }
+  .submit-btn{
+    align-self:flex-start; margin-top:6px;
+    font-family:'IBM Plex Mono', monospace; font-size:0.9rem; text-transform:uppercase; letter-spacing:0.06em;
+    background:var(--highlighter); color:var(--ink); border:none; padding:16px 28px; cursor:pointer;
+    transition:transform .18s ease;
+  }
+  .submit-btn:hover{ transform:translate(-2px,-2px); }
+  .form-note{ font-family:'IBM Plex Mono', monospace; font-size:0.72rem; color:var(--grey); }
+
+  footer{ padding:36px 0; }
+  footer .wrap{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+  footer .fnote{ font-family:'IBM Plex Mono', monospace; font-size:0.72rem; color:var(--grey); }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ transition:none !important; scroll-behavior:auto !important; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <div class="logo">AWEB <span>COPYWRITING</span></div>
+    <div class="navlinks">
+      <a href="#work">Swipe File</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="navcall" href="tel:92080722">☎ 92 08 07 22</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Freelance Copywriter · Words that sell stuff</div>
+    <h1 class="headline">Boring copy is bad for business. <span class="mark">Let's fix that.</span></h1>
+    <p class="hero-sub">Hi, I'm AWEB. I write product pages and landing pages that people actually finish reading — and then click "buy." No jargon, no fluff, just words that work.</p>
+    <div class="hero-cta">
+      <a class="btn-primary" href="#contact">Get a free copy audit →</a>
+      <a class="btn-ghost" href="#work">See some samples</a>
+    </div>
+    <div class="hero-meta">
+      <div><b>72hr</b>Typical first-draft turnaround</div>
+      <div><b>1:1</b>Direct with the writer, no account managers</div>
+      <div><b>#92080722</b>Call or WhatsApp anytime</div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-title">Show, don't tell</div>
+      </div>
+      <div class="section-note">Two quick samples, shown with the notes I'd actually leave myself. <mark style="background:rgba(62,107,255,0.3); color:var(--paper); padding:0 3px;">Highlighted</mark> lines are the ones doing the work.</div>
+    </div>
+
+    <div class="swipe-grid">
+
+      <div class="swipe-card">
+        <div class="swipe-tag">E-commerce product page · Sample</div>
+        <div class="swipe-headline">"The water bottle people actually refill."</div>
+        <div class="swipe-body">
+          Product description for a reusable bottle brand. <mark>Leads with the one problem every other bottle page ignores</mark> — that people stop using them after week two — then shows exactly why this one's different, in plain words instead of spec sheets.
+        </div>
+        <div class="swipe-margin">Dropped "premium" and "innovative" — everyone says that, nobody believes it.</div>
+        <div class="swipe-foot"><span>Fictional brand: Northshore Goods</span><span>Sample</span></div>
+      </div>
+
+      <div class="swipe-card">
+        <div class="swipe-tag">Landing page · Sample</div>
+        <div class="swipe-headline">"Stop pricing your time. Start pricing your outcome."</div>
+        <div class="swipe-body">
+          Landing page for a freelance tool. <mark>Reframes the offer around the visitor's result in the first six words</mark>, before price ever comes up. Three quick proof points, then one clear button.
+        </div>
+        <div class="swipe-margin">Cut a whole paragraph here — one strong claim beats three medium ones.</div>
+        <div class="swipe-foot"><span>Fictional brand: Ledgerly</span><span>Sample</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-title">What I write</div>
+      <div class="section-note">Pick one project or bring me in for the whole funnel.</div>
+    </div>
+    <div class="services-list">
+      <div class="service-row">
+        <div class="service-num">01</div>
+        <div class="service-name">Landing &amp; sales pages</div>
+        <div class="service-desc">Full-page structure, headline testing, and objection-handling copy built to convert cold traffic.</div>
+      </div>
+      <div class="service-row">
+        <div class="service-num">02</div>
+        <div class="service-name">Email sequences</div>
+        <div class="service-desc">Welcome flows, cart recovery, launch sequences — written to be opened, read, and acted on.</div>
+      </div>
+      <div class="service-row">
+        <div class="service-num">03</div>
+        <div class="service-name">Ad copy</div>
+        <div class="service-desc">Meta, Google and LinkedIn primary text and headlines, written and iterated against your actual audience.</div>
+      </div>
+      <div class="service-row">
+        <div class="service-num">04</div>
+        <div class="service-name">Brand voice &amp; messaging</div>
+        <div class="service-desc">A documented voice guide so every future page, email and ad sounds like the same business.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-title">How a project runs</div>
+      <div class="section-note">No mystery, no ten-round revision spiral.</div>
+    </div>
+  </div>
+  <div class="process-grid">
+    <div class="process-step">
+      <div class="k">Step 1</div>
+      <h3>Brief call</h3>
+      <p>20 minutes on your offer, audience and what "working" looks like.</p>
+    </div>
+    <div class="process-step">
+      <div class="k">Step 2</div>
+      <h3>Research</h3>
+      <p>I read your reviews, your competitors, and your support tickets before I write a word.</p>
+    </div>
+    <div class="process-step">
+      <div class="k">Step 3</div>
+      <h3>First draft</h3>
+      <p>Delivered within 72 hours, with margin notes explaining every key choice.</p>
+    </div>
+    <div class="process-step">
+      <div class="k">Step 4</div>
+      <h3>Two revisions</h3>
+      <p>Built into every project, no extra invoice, until it's ready to publish.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div class="contact-headline">Have an offer that deserves <em>better words?</em></div>
+      <div class="contact-grid">
+        <div style="display:flex; flex-direction:column; gap:28px;">
+          <div class="contact-block">
+            <div class="label">Call or WhatsApp</div>
+            <div class="value highlighter">92 08 07 22</div>
+          </div>
+          <div class="contact-block">
+            <div class="label">Studio</div>
+            <div class="value">AWEB Copywriting</div>
+          </div>
+          <div class="contact-block">
+            <div class="label">Response time</div>
+            <div class="value">Under 24h</div>
+          </div>
+        </div>
+        <form class="leadform" onsubmit="event.preventDefault(); this.querySelector('.submit-btn').textContent='Sent — I\'ll reply within 24h'; this.querySelector('.submit-btn').disabled=true;">
+          <input type="text" placeholder="Your name" required>
+          <input type="text" placeholder="Business / project" required>
+          <textarea placeholder="What do you need written?" required></textarea>
+          <button class="submit-btn" type="submit">Send brief →</button>
+          <div class="form-note">Demo form — connect it to your email or CRM to go live.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo" style="font-size:0.95rem;">AWEB <span>COPYWRITING</span></div>
+    <div class="fnote">© 2026 AWEB Copywriting · 92 08 07 22</div>
+  </div>
+</footer>
+
+</body>
+</html>
